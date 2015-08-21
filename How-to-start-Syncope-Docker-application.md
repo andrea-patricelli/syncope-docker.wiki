@@ -62,6 +62,7 @@ To export your Apache Syncope docker image run:
 ``
 docker save syncope-docker > /tmp/syncope-docker.tar
 ``
+
 You can also compress this image to reduce its size, gzip is very powerful with this image.
 
 to import Apache Syncope docker image:
