@@ -18,8 +18,7 @@ Then place the two wars in the same directory of Dockerfile. In this project is 
 To build docker image from `Dockerfile` in the project (it is the core of docker build process) run:
 
 ``
-cd syncope-docker
-
+cd syncope-docker;
 docker build -t syncope-docker .
 ``
 
