@@ -1,0 +1,1 @@
+[How to run Syncope Docker](https://github.com/andrea-patricelli/syncope-docker/wiki/How-to-start-Syncope-Docker-application)
