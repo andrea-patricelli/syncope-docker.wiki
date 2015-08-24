@@ -8,7 +8,7 @@ To generate this two wars please follow the guide here: [Run Syncope in real env
 You have to set conf.directory, bundles.directory and log.directory to `/app/syncope/`, here is the maven build command to use:
 
 ``
-mvn clean package -Dconf.directory=/opt/syncope/conf -Dbundles.directory=/opt/syncope/bundles -Dlog.directory=/opt/syncope/log
+mvn clean package -Dconf.directory=/app/syncope/conf -Dbundles.directory=/app/syncope/bundles -Dlog.directory=/app/syncope/log
 ``
 
 Then place the two wars in the same directory of Dockerfile. In this project is **syncope-docker** directory.
