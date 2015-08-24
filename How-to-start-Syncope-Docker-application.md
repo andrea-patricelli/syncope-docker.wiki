@@ -55,6 +55,8 @@ to open a bash on the running container (very useful):
 docker exec -it syncope-docker bash
 ``
 
+**Notes: it is important to have all needed files in the same directory of the Dockerfile during container build.
+
 ## How to export/import Docker images
 
 To export your Apache Syncope docker image run:
