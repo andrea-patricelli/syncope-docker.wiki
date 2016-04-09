@@ -22,6 +22,8 @@ cd syncope-docker;
 docker build -t syncope-docker .
 ``
 
+### Run with simple Docker
+
 Once the process has finished you can run a container starting from docker images this way:
 
 ``
@@ -56,6 +58,40 @@ docker exec -it syncope-docker bash
 ``
 
 **Note**: it is important to have all needed files in the same directory of the Dockerfile during container build.
+
+### Run with `docker-compose`
+
+Docker Compose is a command, based on Docker, to simplify build, startup, destroy of containers. It's configured through a `.yml` file that specifies container involved and relations between them.
+Apache Syncope docker compose file can be found in the root of the project. As you can see there database and application are two different containers, a bit more canonical (from a "docker" point of view) configuration.
+
+To build containers and then startup application with `docker-compose` you only need to move in the folder that contains the `docker-compose.yml` file and run:
+
+```
+docker-compose up -d
+```
+
+Important: this command deletes (if there are) previous containers and recreates new ones. So use this command only the first time you run the application or when you want to recreate all containers.
+To run a previously created container execute:
+
+```
+docker-compose start
+```
+
+and to stop:
+
+
+```
+docker-compose stop
+```
+
+To restart:
+
+
+```
+docker-compose restart
+```
+
+That's all ;)
 
 ## How to export/import Docker images
 
