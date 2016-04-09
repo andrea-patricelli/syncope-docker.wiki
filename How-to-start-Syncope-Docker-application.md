@@ -61,10 +61,18 @@ docker exec -it syncope-docker bash
 
 ### Run with `docker-compose`
 
-**Move to the branch** `syncope_docker_deb` with:
+Before starting:
+- **Move to the branch** `syncope_docker_deb` with:
 
 ```
 git fetch; git checkout syncope_docker_deb
+```
+
+- build `syncope-docker` image with the previoously mentioned command:
+
+```
+cd syncope-docker;
+docker build -t syncope-docker .
 ```
 
 Docker Compose is a command, based on Docker, to simplify build, startup, destroy of containers. It's configured through a `.yml` file that specifies container involved and relations between them.
