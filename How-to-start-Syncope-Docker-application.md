@@ -91,6 +91,19 @@ To restart:
 docker-compose restart
 ```
 
+To see running containers (related to the `.yml` configuration):
+
+```
+docker-compose ps
+```
+
+To see logs of all the containers:
+
+```
+docker-compose logs
+```
+
+All other mentioned commands (to manage containers, to run shell) run with simple docker are still valid, of course (pay attention to containers names).
 That's all ;)
 
 ## How to export/import Docker images
