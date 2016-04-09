@@ -61,7 +61,7 @@ docker exec -it syncope-docker bash
 
 ### Run with `docker-compose`
 
-**Move to the branch `syncope_docker_deb`** with:
+**Move to the branch** `syncope_docker_deb` with:
 
 ```
 git fetch; git checkout syncope_docker_deb
