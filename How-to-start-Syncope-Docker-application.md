@@ -77,6 +77,8 @@ To run a previously created container execute:
 docker-compose start
 ```
 
+As usual you have to wait for tomcat startup (about 40-50 seconds).  
+
 and to stop:
 
 
