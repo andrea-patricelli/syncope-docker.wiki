@@ -61,6 +61,12 @@ docker exec -it syncope-docker bash
 
 ### Run with `docker-compose`
 
+**Move to the branch `syncope_docker_deb`** with:
+
+```
+git fetch; git checkout syncope_docker_deb
+```
+
 Docker Compose is a command, based on Docker, to simplify build, startup, destroy of containers. It's configured through a `.yml` file that specifies container involved and relations between them.
 Apache Syncope docker compose file can be found in the root of the project. As you can see there database and application are two different containers, a bit more canonical (from a "docker" point of view) configuration.
 
